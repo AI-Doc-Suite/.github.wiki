@@ -1,7 +1,7 @@
 # AI Doc Suite
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/f/f1/AI_Doc_Suite_logo.jpg"
+  <img src="https://aidocsuite.com/images/ai-doc-suite-logo.png"
        alt="AI Doc Suite logo"
        width="180" />
 </p>
